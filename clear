@@ -1,0 +1,11 @@
+[1mdiff --git a/FirstCode.txt b/FirstCode.txt[m
+[1mindex 87d084a..8701969 100644[m
+[1m--- a/FirstCode.txt[m
+[1m+++ b/FirstCode.txt[m
+[36m@@ -1 +1,3 @@[m
+[31m-hello world !!!!!!!;[m
+\ No newline at end of file[m
+[32m+[m[32mhello world !!!!!!!;[m
+[32m+[m[32mtake input from user[m[41m [m
+[32m+[m[32madd the values[m
+\ No newline at end of file[m
